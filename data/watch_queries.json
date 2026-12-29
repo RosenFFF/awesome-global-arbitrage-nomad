@@ -1,0 +1,12 @@
+[
+  {
+    "label": "Digital Nomad & Remote Resources",
+    "query": "digital nomad awesome OR nomad visa remote work stars:>50 pushed:>2025-01-01",
+    "target_category": "nomad-global-awesome"
+  },
+  {
+    "label": "Fintech & Currency Open Source",
+    "query": "exchange rates api open source OR multi currency billing stars:>100 pushed:>2025-01-01",
+    "target_category": "fx-remittance-comparison"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "last_scan_at": "2026-12-29T10:27:41Z",
+  "reserved_slots": [
+    {
+      "slot_id": "GLB-01",
+      "category": "digital-nomad-visas-official",
+      "topic": "2026–2027 各国数字游民签证收入门槛与免税期最新变动表",
+      "status": "待补充",
+      "notes": "对照日本、西班牙、葡萄牙、泰国 DTV、阿联酋最新政策"
+    },
+    {
+      "slot_id": "GLB-02",
+      "category": "international-tax-compliance",
+      "topic": "非美国居民 Single-Member LLC Form 5472 + 1120 年度申报核对清单",
+      "status": "待补充",
+      "notes": "避免漏报引发高额罚款的合规提醒"
+    }
+  ],
+  "auto_discovered": []
+}

@@ -1,0 +1,21 @@
+{
+  "repo_key": "arbitrage",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-global-arbitrage-nomad",
+  "repo_url": "https://github.com/RosenFFF/awesome-global-arbitrage-nomad",
+  "pages_url": "https://rosenfff.github.io/awesome-global-arbitrage-nomad/",
+  "title": "Awesome Global Business Setup, Cross-Border Payments, Tax & Digital Nomad",
+  "subtitle": "全球跨境架构、海外公司注册、多币种银行支付、税务合规与数字游民全景库：美/港/新/爱沙尼亚公司、全球收付款费率、数字游民签证、购买力套利与远程办公工具",
+  "github_description": "全球跨境商业基建与数字游民信息差全景库：海外公司自助注册 (US LLC/HK/SG/e-Residency)、跨境银行与金融科技多币种账户、全球数字游民签证官方通道、购买力平价套利与跨境合规指南（含可视化门户与定时更新）",
+  "topics": [
+    "digital-nomad",
+    "cross-border-payments",
+    "global-business",
+    "fintech",
+    "remote-work",
+    "e-residency",
+    "llc",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    E[\"01 全球商业实体<br>US LLC / 香港 / 新加坡 / 爱沙尼亚\"] --> B[\"02 跨境银行与收单<br>Mercury / Wise / Airwallex / MoR\"] --> V[\"03 数字游民签证与移居<br>官方签证通道 / 生活成本对比\"] --> T[\"04 国际税务合规与套利<br>CRS / W-8BEN / 地域购买力差\"]"
+}
